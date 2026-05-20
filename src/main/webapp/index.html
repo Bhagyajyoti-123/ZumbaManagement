@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Zumba Management System</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 40px 50px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+            width: 480px;
+        }
+        h1 { color: #0f3460; font-size: 26px; margin-bottom: 6px; }
+        p  { color: #666; margin-bottom: 30px; font-size: 14px; }
+        .section { margin-bottom: 28px; }
+        .section h2 { color: #444; font-size: 15px; text-transform: uppercase;
+                      letter-spacing: 1px; margin-bottom: 12px; }
+        a.btn {
+            display: inline-block;
+            padding: 10px 22px;
+            margin: 5px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            transition: opacity 0.2s;
+        }
+        a.btn:hover { opacity: 0.85; }
+        .btn-primary   { background: #0f3460; color: white; }
+        .btn-secondary { background: #e94560; color: white; }
+        .btn-info      { background: #533483; color: white; }
+        .btn-success   { background: #06923e; color: white; }
+        hr { border: none; border-top: 1px solid #eee; margin: 18px 0; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>🎵 Zumba Management System</h1>
+        <p>Manage batches and participants with ease</p>
+        <hr>
+        <div class="section">
+            <h2>📋 Batch Operations</h2>
+            <a class="btn btn-primary"   href="add-batch.html">Add Batch</a>
+            <a class="btn btn-info"      href="BatchController?action=list">View All Batches</a>
+            <a class="btn btn-secondary" href="update-batch.html">Update Batch</a>
+        </div>
+        <div class="section">
+            <h2>👤 Participant Operations</h2>
+            <a class="btn btn-success"   href="add-participant.html">Add Participant</a>
+            <a class="btn btn-info"      href="ParticipantController?action=list">View All Participants</a>
+            <a class="btn btn-secondary" href="update-participant.html">Update Participant</a>
+        </div>
+    </div>
+</body>
+</html>

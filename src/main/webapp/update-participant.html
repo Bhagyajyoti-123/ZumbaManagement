@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Update Participant</title>
+    <style>
+        body { font-family:Arial,sans-serif; background:#f0f2f5;
+               display:flex; align-items:center; justify-content:center; min-height:100vh; }
+        .card { background:white; padding:36px 44px; border-radius:10px;
+                box-shadow:0 4px 20px rgba(0,0,0,.15); width:420px; }
+        h3 { color:#e94560; margin-bottom:24px; }
+        label { display:block; margin-bottom:4px; color:#555; font-size:13px; font-weight:bold; }
+        input { width:100%; padding:9px 12px; margin-bottom:16px;
+                border:1px solid #ccc; border-radius:5px; font-size:14px; }
+        input[type=submit] { background:#e94560; color:white; border:none;
+                             cursor:pointer; font-size:15px; padding:11px; }
+        input[type=submit]:hover { background:#c73050; }
+        a { display:block; text-align:center; margin-top:14px;
+            color:#0f3460; font-size:13px; text-decoration:none; }
+        p { color:#666; font-size:13px; margin-bottom:14px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h3>✏️ Update Participant by ID</h3>
+        <p>Enter the Participant ID you want to edit, then click Load.</p>
+        <form action="ParticipantController" method="get">
+            <input type="hidden" name="action" value="edit">
+            <label for="pid">Participant ID</label>
+            <input type="number" id="pid" name="pid" placeholder="e.g. 1001" required>
+            <input type="submit" value="Load Participant">
+        </form>
+        <a href="index.html">← Back to Home</a>
+    </div>
+</body>
+</html>
